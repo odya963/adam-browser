@@ -46,3 +46,6 @@ npm test
 ```
 
 رخصة MIT. Chromium وElectron مشروعان مفتوحا المصدر برخصتيهما.
+
+ملاحظة: أيقونة التثبيت `assets/icon.png` موجودة في نسخة ZIP؛ إن نسخت
+المستودع وحده ولّدها من `assets/logo.svg` بأي محوّل صور قبل `npm run dist`.
