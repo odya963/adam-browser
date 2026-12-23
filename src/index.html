@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>متصفح آدم — Adam Browser</title>
+<link rel="icon" href="../assets/logo.svg">
+<style>
+  body { margin:0; font-family:system-ui,sans-serif; background:#0b1026; color:#f5f2ea;
+         display:flex; flex-direction:column; height:100vh; }
+  #tabs { display:flex; gap:6px; padding:8px 8px 0; overflow-x:auto; }
+  .tab { background:#151d42; color:inherit; border:0; border-radius:10px 10px 0 0;
+         padding:8px 14px; cursor:pointer; white-space:nowrap; max-width:220px;
+         overflow:hidden; text-overflow:ellipsis; }
+  .tab.active { background:#24306b; }
+  #bar { display:flex; gap:6px; padding:10px; background:#121a3d; align-items:center; }
+  #bar button { background:#24306b; color:inherit; border:0; border-radius:8px;
+                padding:9px 13px; cursor:pointer; font-size:15px; }
+  #address { flex:1; padding:10px 14px; border-radius:999px; border:1px solid #33407c;
+             background:#0e1430; color:inherit; font-size:15px; }
+  #go { background:#d4a017 !important; color:#141414 !important; font-weight:700; }
+  webview { flex:1; width:100%; }
+</style>
+</head>
+<body>
+  <div id="tabs"></div>
+  <div id="bar">
+    <button id="back" title="رجوع">→</button>
+    <button id="forward" title="تقدم">←</button>
+    <button id="reload" title="تحديث">↻</button>
+    <input id="address" placeholder="ابحث أو اكتب عنوان موقع...">
+    <button id="go">اذهب</button>
+    <button id="bookmark" title="العلامات">★</button>
+    <button id="newtab" title="تبويب جديد">+</button>
+    <button id="private" title="نافذة خاصة">🕶</button>
+  </div>
+  <webview id="view" allowpopups></webview>
+  <script src="url.js"></script>
+  <script src="renderer.js"></script>
+</body>
+</html>

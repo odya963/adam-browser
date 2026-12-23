@@ -1,0 +1,35 @@
+{
+  "build": {
+    "appId": "com.odya963.adambrowser",
+    "files": [
+      "src/**",
+      "assets/**",
+      "package.json"
+    ],
+    "linux": {
+      "target": "AppImage"
+    },
+    "mac": {
+      "target": "dmg"
+    },
+    "productName": "Adam Browser",
+    "win": {
+      "target": "nsis"
+    },
+    "icon": "assets/icon.png"
+  },
+  "description": "متصفح آدم — متصفح عربي مبني على محرك Chromium مفتوح المصدر عبر Electron",
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "license": "MIT",
+  "main": "src/main.js",
+  "name": "adam-browser",
+  "scripts": {
+    "dist": "electron-builder",
+    "start": "electron .",
+    "test": "node --test tests/url.test.js"
+  },
+  "version": "0.1.0"
+}
